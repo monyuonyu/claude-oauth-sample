@@ -1,0 +1,23 @@
+{
+  "name": "claude-oauth-sample",
+  "version": "1.0.0",
+  "description": "Claude Pro/Max OAuth認証のサンプルアプリケーション",
+  "type": "module",
+  "main": "example.js",
+  "scripts": {
+    "start": "node example.js",
+    "login": "node login.js",
+    "chat": "node chat.js"
+  },
+  "keywords": [
+    "claude",
+    "oauth",
+    "anthropic",
+    "ai"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.38.0"
+  }
+}

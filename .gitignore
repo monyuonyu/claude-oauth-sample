@@ -1,0 +1,23 @@
+# 認証情報（機密情報）
+credentials.json
+.verifier.tmp
+
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ログ
+*.log
