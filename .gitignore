@@ -3,11 +3,18 @@ credentials.json
 .verifier.tmp
 
 # Node.js
-node_modules/
+nodejs/node_modules/
+nodejs/package-lock.json
 npm-debug.log
 yarn-error.log
-package-lock.json
 yarn.lock
+
+# Python
+python/venv/
+python/__pycache__/
+python/*.pyc
+__pycache__/
+*.pyc
 
 # macOS
 .DS_Store
